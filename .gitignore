@@ -1,0 +1,31 @@
+# Build output, archives and local diagnostics
+*.exe
+*.dll
+*.pdb
+*.zip
+*.log
+*.user
+*.suo
+.vs/
+bin/
+obj/
+renders/
+checks/
+fixture-*/
+
+# Never commit audio, mixer profiles, application settings or credentials
+*.goxlr
+*.goxlrMicProfile
+*.settings
+*.wav
+*.flac
+*.ogg
+*.mp3
+*.m4a
+*.aac
+*.pcm
+*.raw
+*.key
+*.pem
+.env
+.env.*
